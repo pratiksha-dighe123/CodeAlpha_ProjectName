@@ -51,8 +51,8 @@ public class Main {
 
         double average = (double) total / students.size();
 
-        System.out.println("\nAverage Marks: " + average);
+        System.out.println("\nAverage Marks: "+ average);
         System.out.println("Highest Marks: " + highest);
-        System.out.println("Lowest Marks: "+lowest);
+        System.out.println("Lowest Marks: "+ lowest);
     }
 }
