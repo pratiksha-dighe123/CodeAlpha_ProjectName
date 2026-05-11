@@ -17,7 +17,7 @@ public class Main {
 
             System.out.println("\nEnter Details of Student " + (i + 1));
 
-            System.out.print("Name: ");
+            System.out.print("Name:");
             String name = sc.nextLine();
 
             System.out.print("Marks: ");
